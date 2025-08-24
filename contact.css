@@ -1,0 +1,231 @@
+body {
+  overflow-x: hidden;
+  background: url(building.jpg) scroll ; 
+background-size: cover;
+
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+.nav-link{
+    color: rgb(74, 74, 173);
+}
+
+.h{
+    background-color: aliceblue;
+    width: 300px;
+    height: 150px;
+    color: #6b6b6b;
+    text-align: center;
+    padding-top: 20px;
+    border-radius: 10px;
+}
+
+
+.navbar{  
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  gap: 40px;
+  position: relative;
+  left: 50rem;
+  background-color:white;
+  width: 600px;
+  padding-top: 30px; 
+  padding-bottom: 30px; 
+  bottom: 120px;
+  padding-left: 50px;
+  color: black;
+} 
+
+.index{
+  display: grid;
+  grid-template-columns: 1fr,3fr;
+}
+
+.nav-link {
+  font-size: 1.2rem;
+}
+.meet{
+    background-image: url(meating.jpg)  ;
+    height: 300px;
+    width: 80vw;
+    margin-left: 10vw;    
+    margin-top: 20vh;
+    text-align: center;
+    padding-top: 150px;
+    padding-bottom: 100px;
+}
+
+
+
+
+.con{
+    height: 150px;
+    width: 80vw;
+    color: white;
+    /* border: 1px solid  rgba(0, 0, 0, 0.575); */
+    background-color: rgba(0, 0, 0, 0.575);
+    padding-bottom: 50px;
+   
+}
+.cont1{
+    font-size: 60px;
+}
+.cont2{
+    font-size: 30px;
+}
+
+
+/* .type{
+    position: relative;
+    left: 60px;
+    bottom: 200px;
+} */
+
+
+.form{
+    height: 90vh;
+    width: 40vw;
+    background-color: rgba(0, 0, 0, 0.575);
+    text-decoration: underline;
+    line-height: 80px;      
+    
+}
+.form_child{
+    padding-left: 50px;
+    padding-top: 100px;
+
+}
+
+
+input[type="text"],.area , .button_1{
+    font-size: 30px;
+    background-color:rgba(0, 0, 0,0.575) ;
+    border: 1px rgba(0, 0, 0,0.575) ;
+    color: white;
+    padding: 15px;
+    text-decoration: underline 1px ;
+}
+
+input[type="email1"],.area , .button_1{
+    font-size: 30px;
+    background-color:rgba(0, 0, 0,0.575) ;
+    border: 1px rgba(0, 0, 0,0.575) ;
+    color: white;
+    padding: 15px;
+    text-decoration: underline 1px ;
+}
+
+textarea[type="area"],.area , .button_1{
+    font-size: 30px;
+    background-color:rgba(0, 0, 0,0.575) ;
+    border: 1px rgba(0, 0, 0,0.575) ;
+    color: white;
+    padding: 15px;
+    text-decoration: underline 1px ;
+}
+
+
+
+.icon{
+    height: 90vh;
+    width: 40vw;
+    background-color: rgba(0, 0, 0, 0.575);
+    color: white;
+    text-align: center;
+    position: relative;
+
+
+}
+.icon2{
+    position: relative;
+    top: 50px;
+}
+.i{
+   height: 100px;
+   width: 100px;
+   border: 2px solid;
+   border-radius: 100%;
+   display: flex;
+justify-content: center;
+align-items: center;
+position: relative;
+left: 250px;
+top: 20px;
+
+
+}
+
+
+.type{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-top: 100px;
+    padding-left: 100px;
+}
+
+.flow{
+    padding-top: 25px;
+    font-size: 30px;
+}
+p{
+    font-size: 25px;
+}
+
+.button_1{
+    border-radius: 10px;
+    background-color: rgb(73, 73, 92);
+}
+
+
+
+.keyboard{
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    /* padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 50px; */
+    padding: 100px;
+   
+}
+
+
+.updates{
+    height: 397px;
+    width: 800px;
+    border: 2px solid ;
+    background-color: white;
+    text-align: center;    
+
+}
+
+.mark{
+    font-size: 30px;
+    border: 1px solid;
+}
+button{
+    border-radius: 10px;
+    background-color: blue;
+}
+button:hover{
+    background-color: rgb(94, 133, 184);
+    
+}
+
+a{
+    color:grey;
+}
+.parent3{
+    margin:100px;
+    text-align: center;
+    color:white;
+}
+span{
+    color:white;
+}
+span:hover{
+    color: blue;
+}

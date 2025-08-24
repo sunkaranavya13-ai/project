@@ -1,0 +1,488 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Open Sans", Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #6b6b6b;
+  overflow-x: hidden;
+  overflow-x: hidden;
+  background: url(building.jpg) scroll ; 
+  background-size: cover;
+}
+a:hover {
+  text-decoration: none;
+}
+
+.nav-link{
+    color: rgb(74, 74, 173);
+}
+
+.h{
+    background-color: aliceblue;
+    width: 300px;
+    height: 150px;
+    color: #6b6b6b;
+    text-align: center;
+    padding-top: 20px;
+    border-radius: 10px;
+}
+
+
+header{  
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  gap: 40px;
+  position: relative;
+  left: 50rem;
+  background-color:white;
+  width: 600px;
+  padding-top: 30px; 
+  padding-bottom: 30px; 
+  bottom: 120px;
+  padding-left: 50px;
+  color: black;
+} 
+
+.index{
+  display: grid;
+  grid-template-columns: 1fr,3fr;
+}
+
+.nave-link {
+  font-size: 1.2rem;
+}
+
+
+
+
+
+a:hover {
+  text-decoration: none;
+}
+
+.container-fluid {
+  max-width: 1310px;
+}
+
+.small,
+small {
+  font-size: 90%;
+}
+
+.parallax-window {
+  min-height: 1100px;
+  background: transparent;
+}
+
+.tm-bg-white-transparent {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.tm-brand-row {
+  align-items: center;
+  padding-top: 40px;
+  padding-bottom: 28px;
+}
+
+.tm-brand-container {
+  max-width: 400px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tm-brand-icon {
+  width: 79px;
+  height: 77px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #333436;
+  color: white;
+  border-radius: 50%;
+  margin-right: 25px;
+}
+
+.tm-brand-name {
+  font-size: 2.3rem;
+  color: #333333;
+}
+
+/* Nav */
+.tm-navbar {/*   padding: 19px 63px; */max-width: 840px;min-height: 120px;;}
+
+.tm-navbar .navbar-nav {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+
+.navbar-expand-lg .navbar-nav .nave-link {
+  padding: 19px;
+}
+
+.navbar-light .navbar-nav .nav-link,
+.navbar-light .navbar-nav .active > .nav-link,
+.navbar-light .navbar-nav .nav-link.active,
+.navbar-light .navbar-nav .nav-link.show,
+.navbar-light .navbar-nav .show > .nav-link {
+  color: #666768;
+}
+
+.navbar-light .navbar-nav .nav-item.green-highlight.active > .nav-link, 
+.navbar-light .navbar-nav .nav-item.green-highlight .nav-link.active, 
+.navbar-light .navbar-nav .nav-item.green-highlight .nav-link.show, 
+.navbar-light .navbar-nav .nav-item.green-highlight .show > .nav-link {
+  color: #006868;
+}
+
+.nav-item {
+  position: relative;  
+}
+
+.nave-link {
+  font-size: 1.2rem;
+}
+
+.nav-item .tm-nav-link-highlight {
+  visibility: hidden;
+}
+
+.nav-item:hover .tm-nav-link-highlight,
+.nav-item.active .tm-nav-link-highlight {
+  visibility: visible;
+}
+
+.nav-item .nave-link {
+  border-top: 1px solid transparent;
+}
+
+.nav-item.active .nave-link,
+.nav-item:hover .nave-link {
+  border-top-color: #666768;
+}
+
+.tm-nav-link-highlight {
+  width: 16px;
+  height: 16px;
+  background-color: #666768;
+  position: absolute;
+  top: -8px;
+  left: calc(50% - 8px);
+}
+
+.nav-item.active.green-highlight .nave-link,
+.nav-item.green-highlight:hover .nave-link {
+  border-top-color: #006868;
+}
+
+.nav-item.active.green-highlight
+.tm-nav-link-highlight {
+  background-color: #006868;
+}
+
+/* .tm-services-header{
+  background: url(coffee-glass.jpg)scroll;
+  width:50vw;
+  
+} */
+
+/* Home */
+#tmHome {
+  padding-top: 30px;
+  padding-bottom: 68px;
+}
+
+.tm-home-left {
+  max-width: 420px;
+  width: 100%;
+  margin-right: 185px;
+}
+
+.tm-home-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tm-slogan {
+  font-size: 1.4rem;
+  margin-bottom: 30px;
+}
+
+.tm-home-hr {
+  border-top-color: white;
+  margin-bottom: 30px;
+}
+
+.tm-home-title {
+  font-size: 3.5rem;
+  margin-bottom: 40px;
+}
+
+.tm-home-text {
+  margin-bottom: 47px;
+}
+
+.btn {
+  border-radius: 0;
+  padding: 13px 40px;
+  font-size: 1.3rem;
+}
+
+.btn-primary {
+  background-color: white;
+  border: 0;  
+  color: #3E3F40;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active,
+.btn-primary:not(:disabled):not(.disabled).active, 
+.btn-primary:not(:disabled):not(.disabled):active, 
+.show>.btn-primary.dropdown-toggle {
+  background-color: #495057;
+  outline: none;
+  border: none;
+}/* Features section */
+#tmFeatures {
+  padding-top: 68px;
+  padding-bottom: 60px;
+  max-width: 1260px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tm-feature-box {
+  max-width: 360px;
+  min-height: 480px;
+  border-radius: 10px;
+  text-align: center;
+  padding: 40px 50px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tm-feature-name {
+  color: black;
+  margin-bottom: 50px;
+}
+
+.tm-feature-icon-container {
+  width: 110px;
+  height: 110px;
+  border: 1px solid #3E3F40;
+  border-radius: 50%;  
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 60px;
+}
+/* Call to Action section */
+#tmCallToAction {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.tm-bg-white {
+  background-color: white;
+}
+
+.tm-call-to-action-col {
+  display: flex;
+  align-items: center;
+  max-width: 1230px;
+  margin-left: auto;
+  margin-right: auto;
+  flex-direction:row;
+}
+
+.tm-call-to-action-image {
+  margin-right: 20px;
+  width: 400px;
+  height: auto;
+}
+
+.tm-call-to-action-text {
+  padding: 50px 60px;
+  min-height: 400px;
+  width: calc(100% - 400px);
+}
+
+.tm-call-to-action-title {
+  margin-bottom: 45px;
+}
+
+.tm-call-to-action-description {
+  margin-bottom: 55px;
+  font-size: 1.1rem;
+  
+}
+
+p {
+  line-height: 1.7;
+}
+
+.tm-call-to-action-form {
+  display: flex;
+}
+
+.tm-email-input {
+  padding: 15px;
+  margin: 0;
+  width: 355px;
+  margin-right: 20px;
+}
+
+.btn-secondary {
+  background-color: #0299CC;
+  border: none;
+  padding: 10px 50px;
+}
+
+.btn-secondary:hover {
+  background-color: #0fb7f0;
+}
+
+.btn-tertiary {
+  background-color: #006868;
+  color: white;
+  padding: 10px 60px;
+}
+
+.btn-tertiary:hover {
+  background-color: #099f9f;
+  color: white;
+}
+
+.tm-copyright-text {
+  font-size: 1rem;
+  padding-top: 50px;
+  padding-bottom: 45px;
+}
+
+.tm-copyright-link {
+  color: white;
+}
+
+.tm-copyright-link:hover {
+  color: #0fb7f0;
+}
+
+/* Services */
+.tm-services-parallax-header {
+  min-height: 700px;
+  display: flex;
+  align-items: center; 
+  margin-top: 42px;
+  margin-bottom: 22px;
+}
+
+.tm-services-header {
+  position: relative;
+  z-index: 102;
+  width: 100%;
+  padding: 85px 15px 37px 15px;
+}
+
+.tm-services-page-title {
+  font-size: 2.8rem;  
+  padding-bottom: 37px;
+}
+
+.tm-services-detail-box {
+  padding: 80px 70px;
+  margin-top: 22px;
+  margin-bottom: 41px;
+}
+
+#tmServices .tabs {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tm-tabs-container {
+  display: flex;
+  padding-top: 40px;
+  padding-bottom: 135px;
+}
+
+.tm-tab-links {
+  margin-right: 40px;
+  width: 380px;
+}
+
+.tm-tab-contents {
+  width: calc(100% - 420px);
+
+}
+
+#tmServices .tabs li {
+  margin-bottom: 36px;
+}
+
+#tmServices .tabs li:last-child {
+  margin-bottom: 0;
+}
+
+#tmServices .tabs a {
+  display: flex;
+  align-items: center;  
+  text-align: left;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background-color: rgba(15, 29, 32, 0.77);
+  border: 1px solid rgba(15, 29, 32, 0.77);
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 20px 30px;
+  transition: all 0.3s;  
+}
+
+#tmServices .tabs .icon-wrap {
+  width: 75px;
+  height: 75px;
+  border: 1px solid white;
+  border-radius: 50%;  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 30px;
+}
+
+#tmServices .tabs .active,
+#tmServices .tabs a:hover {
+    border-color: white;
+    color: #fff!important;
+}
+
+#first-tab-group > div {
+  background-color: rgba(15, 29, 32, 0.77);
+  color: white;
+  padding: 45px 60px;
+  min-height: 423px;
+}
+
+.tm-service-tab-title,
+.tm-service-tab-p {
+  margin-bottom: 40px;
+}
+
+.tm-bg-black-transparent {
+  background-color: rgba(15, 29, 32, 0.76);
+  color: white;
+}
